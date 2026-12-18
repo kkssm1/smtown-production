@@ -1,0 +1,22 @@
+# 렌더 결과물 — 최종본은 Google Drive 지지 폴더가 원본
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# 비밀값
+.env
+*.env
+*secret*
+*token*
+credentials*
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
